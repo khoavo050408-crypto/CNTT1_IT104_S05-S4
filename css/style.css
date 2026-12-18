@@ -1,0 +1,134 @@
+/* Bài S4 (bản 2): thiết kế theo thiet_ke.md. Màu, chữ và quy tắc đều ghi ở đó. */
+
+body {
+  margin: 0;
+  background: #FAFAF9;
+  color: #1E2A24;
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Noto Serif", Georgia, serif;
+  font-weight: 600;
+  color: #2F6B4F;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin: 2rem 0 0.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin: 0 0 0.25rem;
+}
+
+.site-header {
+  background: #2F6B4F;
+  padding: 1rem 1.25rem;
+}
+
+.brand {
+  font-family: "Noto Serif", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem;
+  color: #F4F7F2;
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.site-nav a,
+.map-link {
+  font-weight: 600;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.site-header .site-nav a {
+  color: #F4F7F2;
+}
+
+.site-header .site-nav a:focus-visible {
+  outline: 3px solid #E2EBE3;
+  outline-offset: 2px;
+}
+
+main {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 2rem;
+}
+
+main a {
+  color: #8C3A2B;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+main a:focus-visible {
+  outline: 3px solid #2F6B4F;
+  outline-offset: 2px;
+}
+
+.lead {
+  font-size: 1.125rem;
+}
+
+.stall {
+  background: #E2EBE3;
+  border-left: 6px solid #2F6B4F;
+  border-radius: 0 10px 10px 0;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+
+.stall .price {
+  color: #8C3A2B;
+  font-weight: 600;
+  margin: 0.25rem 0 0;
+}
+
+.schedule {
+  padding-left: 1.25rem;
+}
+
+.schedule li {
+  margin: 0.35rem 0;
+}
+
+.route {
+  margin-bottom: 0;
+}
+
+.site-footer {
+  border-top: 2px solid #2F6B4F;
+  color: #1E2A24;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 1rem 1.25rem 1.5rem;
+}
+
+@media (min-width: 40rem) {
+  h1 {
+    font-size: 2.5rem;
+  }
+}
